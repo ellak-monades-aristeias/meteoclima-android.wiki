@@ -35,3 +35,5 @@
 
 Το αρχείο CSV παράγεται καθημερινά.
 Μπορείτε να κατεβάσετε το αρχείο CSV που παράχθηκε στις 22/9/2015 εδώ: [http://195.251.31.119/~android/meteoclima20150922.csv](http://195.251.31.119/~android/meteoclima20150922.csv)
+
+Το web service είναι διαθέσιμο στο URL [http://195.251.31.119/~android/db_get_locations.php](http://195.251.31.119/~android/db_get_locations.php) και παίρνει ως παραμέτρους το lat και το lon πχ: [http://195.251.31.119/~android/db_get_locations.php?lat=38.66900000&lon=12.20800000](http://195.251.31.119/~android/db_get_locations.php?lat=38.66900000&lon=12.20800000)
