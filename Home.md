@@ -1,10 +1,20 @@
 **Παραδοτέο 1:** Οι κατάλληλα διαμορφωμένες βάσεις δεδομένων των ατμοσφαιρικών συνθηκών που επικρατούν στην Ευρώπη και την Ελλάδα.
 
-Για την βέλτιστη παρουσίαση και χρήση του Παραδοτέου 1 ανέπτυξα ένα web service το οποίο παίρνει ως παραμέτρους ένα στίγμα (latitude και longitude) και επιστρέφει 24 προβλέψεις σε μορφή JSON. Οι προβλέψεις αφορούν τις τωρινές καιρικές συνθήκες για το πλησιέστερο πλεγματικό σημείο το στίγμα που δόθηκε και για τις επόμενες ώρες και ημέρες. Η απόσταση του πλεγματικού σημείου από το στίγμα που δόθηκε δίνεται στην απάντηση του web service στην μεταβλητή distance.
+Τα προγνωστικά δεδομένα του μοντέλου πρόγνωσης της ACDG για την Ευρώπη και την Ελλάδα εξάγονται για όλα τα πλεγματικά σημεία ανά 3 ώρες και γράφονται καθημερινά σε ένα αρχείο CSV.
+
+Για την βέλτιστη παρουσίαση και χρήση των προγνωστικών δεδομένων ανέπτυξα ένα web service το οποίο παίρνει ως παραμέτρους ένα γεωγραφικό στίγμα (latitude και longitude) και επιστρέφει 24 προβλέψεις σε μορφή JSON. Οι προβλέψεις αφορούν τις τωρινές καιρικές συνθήκες για το πλησιέστερο πλεγματικό σημείο στο γεωγραφικό στίγμα που δόθηκε και για τις επόμενες ώρες και ημέρες. Η απόσταση του πλεγματικού σημείου από το γεωγραφικό στίγμα που δόθηκε δίνεται στην απάντηση του web service στην μεταβλητή distance.
 
 Ο κώδικας του web service βρίσκεται στο repository στον φάκελο server-side ([https://github.com/ellak-monades-aristeias/meteoclima-android/tree/master/server-side](https://github.com/ellak-monades-aristeias/meteoclima-android/tree/master/server-side)).
 
 Η MySQL βάση δεδομένων την οποία διαβάζει το web service ενημερώνεται αυτόματα καθημερινά από το παραγόμενο CSV αρχείο με την βοήθεια του παρακάτω SQL query:
+
+	LOAD DATA LOCAL INFILE '/home/spyros/meteoclima.csv' 
+	INTO TABLE meteoclima
+	FIELDS TERMINATED BY ';' 
+	LINES TERMINATED BY '\n'
+	(yy,mm,dd,hh,lat,lon,mslp,temp,rain,snow,windsp,winddir,relhum,lcloud,mcloud,hcloud,weatherImage,windBeaufort,landOrSea,heatIndex,windDirSym);
+
+Ο μοναδικός πίνακας της βάσης έχει δημιουργηθεί με το παρακάτω SQL query:
 
 	CREATE TABLE meteoclima (
 		id INT NOT NULL AUTO_INCREMENT,
