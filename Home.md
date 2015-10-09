@@ -94,3 +94,5 @@
 Για λόγους τεκμηρίωσης της εργασίας που εκπονήθηκε μπορείτε να κατεβάσετε το αρχείο CSV που παράχθηκε τη 1/9/2015 εδώ: [http://83.212.85.153/~spyros/meteoclima.csv](http://83.212.85.153/~spyros/meteoclima.csv)
 
 Το web service είναι διαθέσιμο (με σταθερή ημερομηνία 1/9/2015) στο URL [http://83.212.85.153/~spyros/meteoclima/db_get_locations.php](http://83.212.85.153/~spyros/meteoclima/db_get_locations.php) και παίρνει ως παραμέτρους το lat και το lon πχ: [http://83.212.85.153/~spyros/meteoclima/db_get_locations.php?lat=38.66900000&lon=12.20800000](http://83.212.85.153/~spyros/meteoclima/db_get_locations.php?lat=38.66900000&lon=12.20800000) 
+
+Τα δεδομένα της ομάδας ACDG συνεχίζουν να παρέχονται δωρεάν σε human readable μορφή στην διεύθυνση http://meteoclima.hua.gr/.
