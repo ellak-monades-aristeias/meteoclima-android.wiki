@@ -89,10 +89,12 @@
 	11: ηλιοφάνεια νεφώσεις πολύ χιόνι
 	12: νεφώσεις πολύ χιόνι
 
-*Λόγω διακοπής παροχής της υπηρεσίας από την ομάδα ACDG η εφαρμογή προσαρμόστηκε ούτως ώστε να χρησιμοποιεί δεδομένα από το http://openweathermap.org/.
+*Λόγω διακοπών στη παροχή της υπηρεσίας από την ομάδα ACDG η εφαρμογή προσαρμόστηκε ούτως ώστε να χρησιμοποιεί δεδομένα από το http://openweathermap.org/.
+
+Η κώδικας της αρχικής εφαρμογής είναι διαθέσιμος εδώ: https://github.com/ellak-monades-aristeias/meteoclima-android/tree/73eb2b70324187f065809d509d92a1e4beaffc08 (το depository την ημερομηνία 5 Οκτωβρίου 2015)
 
 Για λόγους τεκμηρίωσης της εργασίας που εκπονήθηκε μπορείτε να κατεβάσετε το αρχείο CSV που παράχθηκε τη 1/9/2015 εδώ: [http://83.212.85.153/~spyros/meteoclima.csv](http://83.212.85.153/~spyros/meteoclima.csv)
 
 Το web service είναι διαθέσιμο (με σταθερή ημερομηνία 1/9/2015) στο URL [http://83.212.85.153/~spyros/meteoclima/db_get_locations.php](http://83.212.85.153/~spyros/meteoclima/db_get_locations.php) και παίρνει ως παραμέτρους το lat και το lon πχ: [http://83.212.85.153/~spyros/meteoclima/db_get_locations.php?lat=38.66900000&lon=12.20800000](http://83.212.85.153/~spyros/meteoclima/db_get_locations.php?lat=38.66900000&lon=12.20800000) 
 
-Τα δεδομένα της ομάδας ACDG συνεχίζουν να παρέχονται δωρεάν σε human readable μορφή στην διεύθυνση http://meteoclima.hua.gr/.
+Τα δεδομένα της ομάδας ACDG παρέχονται δωρεάν σε human readable μορφή στην διεύθυνση http://meteoclima.hua.gr/.
